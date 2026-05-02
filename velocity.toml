@@ -1,0 +1,30 @@
+config-version = "2.7"
+
+bind = "0.0.0.0:25565"
+
+motd = "<gradient:#8A2BE2:#00BFFF>NexaMC Network</gradient>"
+
+show-max-players = 1000
+
+online-mode = true
+
+force-key-authentication = false
+
+player-info-forwarding-mode = "modern"
+
+forwarding-secret-file = "forwarding.secret"
+
+announce-forge = false
+
+kick-existing-players = false
+
+ping-passthrough = "ALL"
+
+enable-player-address-logging = true
+
+[servers]
+lobby = "nexaminecraft.sdlf.fun:49190"
+
+try = [
+  "lobby"
+]

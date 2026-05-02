@@ -1,0 +1,11 @@
+FROM eclipse-temurin:21-jre
+
+WORKDIR /app
+
+RUN mkdir plugins
+
+ADD https://api.papermc.io/v2/projects/velocity/versions/3.4.0/builds/467/downloads/velocity-3.4.0-467.jar velocity.jar
+
+EXPOSE 25565
+
+CMD ["java", "-Xms512M", "-Xmx512M", "-jar", "velocity.jar"]
